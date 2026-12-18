@@ -33,6 +33,11 @@
         }
     },
     "replace": {
-        "netgen/toolbar": "*"
+        "netgen/toolbar": "self.version"
+    },
+    "extra": {
+        "branch-alias": {
+            "dev-ibexa6": "3.0.x-dev"
+        }
     }
 }
