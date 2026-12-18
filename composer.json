@@ -1,5 +1,5 @@
 {
-    "name": "netgen/toolbar",
+    "name": "se7enxweb/toolbar",
     "description": "Netgen Toolbar Bundle is an Ibexa bundle that implements a handy toolbar on your site with functions most used by the editors.",
     "license": "GPL-2.0-only",
     "type": "ibexa-bundle",
@@ -17,7 +17,7 @@
     ],
     "require": {
         "php": "^8.4",
-        "ibexa/core": "^5.0.10"
+        "ibexa/core": "~6.0.x-dev"
     },
     "require-dev": {
         "netgen/coding-standard": "^1.0"
@@ -32,9 +32,7 @@
             "Netgen\\Bundle\\ToolbarBundle\\": "bundle/"
         }
     },
-    "extra": {
-        "branch-alias": {
-            "dev-master": "2.0.x-dev"
-        }
+    "replace": {
+        "netgen/toolbar": "*"
     }
 }
