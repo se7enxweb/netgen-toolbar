@@ -141,3 +141,9 @@ The Netgen Toolbar comes with its own set of assets. To build these assets for d
 ```bash
     pnpm run prod
 ```
+
+## Copyright
+
+Copyright (C) 1998 - 2026 Exponential Foundation and 7x; All rights reserved.
+
+The copyright notices of the original authors stay valid.
